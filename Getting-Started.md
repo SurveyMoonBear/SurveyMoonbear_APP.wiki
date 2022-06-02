@@ -1,9 +1,9 @@
-# Requirements
-## Permissions
+## Requirements
+### Permissions
 - Collaborator of SurveyMoonBear organization in Github
 - Collaborator of Heroku moonbear app
 
-## Credentials
+### Credentials
 - Dev & Test:
   - Create config/secrets.yml on local [secrets_example.yml](../config/secrets_example.yml)
   - Use your personal Google account and [apply for Google Drive API Token](google/google-drive-api.md)
@@ -11,8 +11,8 @@
 - Production: 
   - Survey Moonbear's Google Drive account & password
 
-# SETUP
-## Run on local
+## SETUP
+### Run on local
 
 1. Clone the repo
 ```
@@ -46,7 +46,7 @@ $ rake spec
 $ rake run:dev
 ```
 
-## Get Remote Access
+### Get Remote Access
 Create a Heroku remote to existing Heroku repo
 ```
 $ heroku git:remote -a moonbear
