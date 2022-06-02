@@ -1,6 +1,6 @@
 Developer could folow the guide to develop SurveyMoonbear.
 - If you would like to **contribute to SurveyMoonbear**, please follow these rules
-  - Make sure your code quality (you could follow [Test your code](test_code.md))
+  - Make sure your code quality (you could follow [Test your code](Test-Code))
   - Contribute to new branch you created
   - Make a PR to merge to `branch: develop`
   - Ask Soumya to do code review
@@ -9,7 +9,7 @@ Developer could folow the guide to develop SurveyMoonbear.
   - After testing all things, make a PR merge `branch: develop` to `branch: master`
   - Ask Soumya to do code review
   - Get remote access and update on Heroku 
-    ([How to update Heroku with updating GitHub code](heroku/update_from_github.md))
+    ([How to update Heroku with updating GitHub code](Update-Heroku-from-Github-master-branch))
   
 - If you would like to **update document or guide**, please follow these rules
   - Contribute document or guide on the `branch: doc` and merge to `branch: master`
@@ -17,31 +17,31 @@ Developer could folow the guide to develop SurveyMoonbear.
 
 ## Getting Start
 - [Getting Start](Getting-Start)
-- [Test your code](test_code.md)
+- [Test your code](Test-Code)
 
 ## Architecture
 
-* [Architecture Intro](architecture/architecture-intro.md)
-* [Infrastructure](architecture/infrastructure.md)
-* [Services](architecture/services.md)
-* [Client-side browser application](architecture/client-side-browser-application.md)
+* [Architecture Intro](Architecture-Intro)
+* [Infrastructure](Infrastructure)
+* [Services](Services)
+* [Client-side browser application](Client-side-browser-application)
 
 ## Google
 
-* [How to get Google Drive API Token](google/google-drive-api.md)
-* [How to apply Google OAuth Verification](google/applying-google-oauth-verification.md)
+* [How to get Google Drive API Token](Google-API-setup)
+* [How to apply Google OAuth Verification](Applying-Google-OAuth-Verification)
 
 ## AWS
-* [How to get a SQS Token](aws/sqs.md)
+* [How to get a SQS Token](AWS-SQS-setup)
 
 ## Heroku
 * [How to update Heroku with updating GitHub code](heroku/update_from_github.md)
-* [How to test on Heroku new stack](heroku/test-on-heroku-new-stack.md)
-* [pgAdmin Remote Connection](heroku/pgAdmin-remote-connection.md)
-* [How to create a staging app](heroku/staging_app.md)
+* [How to test on Heroku new stack](Test-an-app-onHeroku-new-stack)
+* [pgAdmin Remote Connection](pgAdmin-Remote-Connection)
+* [How to create a staging app](Heroku-staging-app-setup)
 
 ## Docker
-- [How to Dockerize](docker/docker_project.md)
+- [How to Dockerize](Docker)
 
 ## Brainstorming
-- [Upcoming Features](brainstorming/upcoming_features.md)
+- [Upcoming Features](Upcoming-Features.md)
