@@ -1,9 +1,4 @@
-# SurveyMoonbear Developer Guide
-
-SurveyMoonbear provides a new way of survey services.  
-Login with your Google account and make your own survey from Google Sheets!
-
-## Developer Guide
+# Developer Guide
 Developer could folow the guide to develop SurveyMoonbear.
 - If you would like to **contribute to SurveyMoonbear**, please follow these rules
   - Make sure your code quality (you could follow [Test your code](test_code.md))
@@ -21,33 +16,33 @@ Developer could folow the guide to develop SurveyMoonbear.
   - Contribute document or guide on the `branch: doc` and merge to `branch: master`
   - Ask Soumya to do code review
 
-### Getting Start
+## Getting Start
 - [Getting Start](getting_start.md)
 - [Test your code](test_code.md)
 
-### Architecture
+## Architecture
 
 * [Architecture Intro](architecture/architecture-intro.md)
 * [Infrastructure](architecture/infrastructure.md)
 * [Services](architecture/services.md)
 * [Client-side browser application](architecture/client-side-browser-application.md)
 
-### Google
+## Google
 
 * [How to get Google Drive API Token](google/google-drive-api.md)
 * [How to apply Google OAuth Verification](google/applying-google-oauth-verification.md)
 
-### AWS
+## AWS
 * [How to get a SQS Token](aws/sqs.md)
 
-### Heroku
+## Heroku
 * [How to update Heroku with updating GitHub code](heroku/update_from_github.md)
 * [How to test on Heroku new stack](heroku/test-on-heroku-new-stack.md)
 * [pgAdmin Remote Connection](heroku/pgAdmin-remote-connection.md)
 * [How to create a staging app](heroku/staging_app.md)
 
-### Docker
+## Docker
 - [How to Dockerize](docker/docker_project.md)
 
-### Brainstorming
+## Brainstorming
 - [Upcoming Features](brainstorming/upcoming_features.md)
