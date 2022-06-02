@@ -16,7 +16,7 @@ Developer could folow the guide to develop SurveyMoonbear.
   - Ask Soumya to do code review
 
 ## Getting Start
-- [Getting Start](Getting-Started)
+- [Getting Start](Getting-Start)
 - [Test your code](test_code.md)
 
 ## Architecture
