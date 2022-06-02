@@ -1,4 +1,3 @@
-# Competitive product analysis
 **Google Form, Survey Monkey, SurveyCake, SurveyMoonbear**
 *Only compare the free version*
 |                | Google Form      | Survey Monkey | SurveyCake | SurveyMoonbear |
