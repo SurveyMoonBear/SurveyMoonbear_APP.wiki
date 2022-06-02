@@ -1,4 +1,3 @@
-# Developer Guide
 Developer could folow the guide to develop SurveyMoonbear.
 - If you would like to **contribute to SurveyMoonbear**, please follow these rules
   - Make sure your code quality (you could follow [Test your code](test_code.md))
