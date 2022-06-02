@@ -1,0 +1,10 @@
+- [ ] customize theme/interface
+- [x] fork question (different answer redirect to different page/question)
+- [x] basic data visualizaion
+- [x] insert img and video by link or youtube
+- [ ] set questionnaire limited answers
+- [ ] set questionnaire expire date
+- [ ] generate QRcode/api
+- [ ] answer export to google sheet
+- [ ] multiple chioce grid (checkbox)
+- [ ] multiple choice ramdom choice
