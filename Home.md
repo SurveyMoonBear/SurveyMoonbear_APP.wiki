@@ -3,8 +3,7 @@ SurveyMoonbear provides a new way of survey services.
 Login with your Google account and make your own survey from Google Sheets!
 
 ## Table of contents
-```
-- Developer Guide
+- [Developer Guide](1-Developer-Guide)
   - Getting Start
   - Architecture
   - Google
@@ -12,5 +11,4 @@ Login with your Google account and make your own survey from Google Sheets!
   - Heroku
   - Docker
   - Brainstorming
-- User Guide
-```
+- [User Guide](2-User-Guide)
