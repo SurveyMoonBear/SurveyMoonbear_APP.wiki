@@ -1,3 +1,4 @@
+## Setup
 1. Create a new heroku dyno name staging
     ```
     heroku create <appname-staging> --remote <staging>
