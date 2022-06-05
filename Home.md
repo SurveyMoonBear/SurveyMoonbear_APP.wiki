@@ -2,7 +2,8 @@
 SurveyMoonbear provides a new way of survey services.
 Login with your Google account and make your own survey from Google Sheets!
 
-## [User Guide](2-User-Guide)
+## [User Guide](User-Guide)
+Users could follow the guide to make you own questionaire
 - [Why you should use SurveyMoonbear](Competitive-product-analysis)
 - [Question Type](Question-Type)
 - [How to Insert an Image](Insert-an-Image)
@@ -10,7 +11,7 @@ Login with your Google account and make your own survey from Google Sheets!
 - [How to make similar/same surveys for different groups without duplicating](Create-Respondents-Group-by-Survey-Link)
 - [How to embedded variable into survey](Embedded-Variable)
 
-## [Developer Guide](1-Developer-Guide)
+## [Developer Guide](Developer-Guide)
 Developer could folow the guide to develop SurveyMoonbear.
 - If you would like to **contribute to SurveyMoonbear**, please follow these rules
   - Make sure your code quality (you could follow [Test your code](Test-Code))
