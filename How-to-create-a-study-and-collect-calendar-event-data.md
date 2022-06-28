@@ -6,7 +6,8 @@
 ![ESM - Frame 12 (1)](https://user-images.githubusercontent.com/44396169/176064906-5cafbd98-5fcf-4df7-94b0-9b774173f1dc.jpg)
 
 ## Step 3. Subscribe participants Google calendar
-Study participant needs to share their calendar access authorization([tutorial for study participant](./How-to-Share-the-Calendar-(For-study-particpant))), then you can subscribe to the study participant's calendar.
+* Study participant needs to share their calendar access authorization(**[tutorial for study participant](./How-to-Share-the-Calendar-(For-study-particpant))**), then you can subscribe to the study participant's calendar.
+
 ![ESM - Frame 14](https://user-images.githubusercontent.com/44396169/176064926-97e2067a-16ff-4b9e-8837-e73574b0106c.jpg)
 
 
