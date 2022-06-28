@@ -3,13 +3,22 @@ SurveyMoonbear provides a new way of survey services.
 Login with your Google account and make your own survey from Google Sheets!
 
 ## [User Guide](User-Guide)
-Users could follow the guide to make you own questionaire
+Survey Designers could follow the guide to make you own questionaire
 - [Why you should use SurveyMoonbear](Competitive-product-analysis)
 - [Question Type](Question-Type)
 - [How to Insert an Image](Insert-an-Image)
 - [How to Insert a Video](Insert-a-Video)
 - [How to make similar/same surveys for different groups without duplicating](Create-Respondents-Group-by-Survey-Link)
 - [How to embedded variable into survey](Embedded-Variable)
+
+Study Designers
+* [How to create a study as a folder for survey collection](./How-to-create-a-study-as-a-folder-for-survey-collection)
+* [How to create an ESM study](./How-to-create-an-ESM-study)
+* [How to create a study and collect calendar event data](./How-to-create-a-study-and-collect-calendar-event-data)
+
+Study Participants
+* [How to share the calendar](./How-to-Share-the-Calendar-(For-study-particpant))
+* [How to confirm to receive email notifications](./How-to-Confirm-to-Receive-Email-Notifications-(For-study-participant))
 
 ## [Developer Guide](Developer-Guide)
 Developer could folow the guide to develop SurveyMoonbear.
