@@ -3,8 +3,9 @@ SurveyMoonbear provides a new way of survey services.
 Login with your Google account and make your own survey from Google Sheets!
 
 ## [User Guide](User-Guide)
+[Why you should use SurveyMoonbear](Competitive-product-analysis)
+
 Survey Designers could follow the guide to make you own questionaire
-- [Why you should use SurveyMoonbear](Competitive-product-analysis)
 - [Question Type](Question-Type)
 - [How to Insert an Image](Insert-an-Image)
 - [How to Insert a Video](Insert-a-Video)
