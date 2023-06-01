@@ -5,3 +5,4 @@
 3. In your **report page1**, list all the column that you will need in the dashboard.
 ![2](https://github.com/SurveyMoonBear/SurveyMoonbear_APP/assets/62873111/60bcc2cc-4b6e-4fba-aa60-365409934d91)
 4. Give each row a proper **score_type** to group the same type of assignments together.
+5. For the leaderboard visualization, you will need to give a number in column **params** to tell how many students to be displayed.
