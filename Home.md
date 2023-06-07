@@ -21,8 +21,11 @@ Study Participants
 * [How to share the calendar](./How-to-Share-the-Calendar-(For-study-particpant))
 * [How to confirm to receive email notifications](./How-to-Confirm-to-Receive-Email-Notifications-(For-study-participant))
 
-Visualization Dashboard
-* [How to create a dashboard](./How-to-create-a-dashboard)
+Dashboard
+* Visualization 
+  - [How to create a dashboard](./How-to-create-a-dashboard)
+  - [8 Types of visualization](./types-of-visualization)
+* Score 
 
 ## [Developer Guide](Developer-Guide)
 Developer could folow the guide to develop SurveyMoonbear.
