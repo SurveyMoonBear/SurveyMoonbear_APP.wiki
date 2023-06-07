@@ -24,7 +24,7 @@ Study Participants
 Dashboard
 * Visualization 
   - [How to create a dashboard](./How-to-create-a-dashboard)
-  - [8 Types of visualization](./types-of-visualization)
+  - [How to set up each visualization](./How-to-set-up-each-visualization)
 * Score 
 
 ## [Developer Guide](Developer-Guide)
